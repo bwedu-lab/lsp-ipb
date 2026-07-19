@@ -1,0 +1,6 @@
+{
+  "name": "Web CMS LSP Sekolah Vokasi IPB",
+  "description": "Content Management System & Portal Informasi Lembaga Sertifikasi Profesi (LSP) Sekolah Vokasi IPB. Pintu utama layanan sertifikasi, profil, jadwal, pengumuman, verifikasi sertifikat, dan pendaftaran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

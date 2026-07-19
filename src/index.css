@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", "Poppins", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* SV IPB Magenta accent color palette */
+  --color-sv-magenta-50: #fdf2f8;
+  --color-sv-magenta-100: #fce7f3;
+  --color-sv-magenta-200: #fbcfe8;
+  --color-sv-magenta-300: #f472b6;
+  --color-sv-magenta-400: #ec4899;
+  --color-sv-magenta-500: #b8004f;
+  --color-sv-magenta-600: #b8004f;
+  --color-sv-magenta-700: #9e1b53;
+  --color-sv-magenta-800: #831443;
+  --color-sv-magenta-900: #501332;
+
+  /* Mapping old ipb-blue classes to SV IPB Magenta for seamless theme conversion */
+  --color-ipb-blue-50: var(--color-sv-magenta-50);
+  --color-ipb-blue-100: var(--color-sv-magenta-100);
+  --color-ipb-blue-200: var(--color-sv-magenta-200);
+  --color-ipb-blue-300: var(--color-sv-magenta-300);
+  --color-ipb-blue-400: var(--color-sv-magenta-400);
+  --color-ipb-blue-500: var(--color-sv-magenta-500);
+  --color-ipb-blue-600: var(--color-sv-magenta-600);
+  --color-ipb-blue-700: var(--color-sv-magenta-700);
+  --color-ipb-blue-800: var(--color-sv-magenta-800);
+  --color-ipb-blue-900: var(--color-sv-magenta-900);
+
+  --color-sv-green-50: #ecfdf5;
+  --color-sv-green-100: #d1fae5;
+  --color-sv-green-500: #10b981; /* Sleek Green Accent */
+  --color-sv-green-600: #059669; /* Sleek Darker Green */
+  --color-sv-green-700: #047857;
+}
+
+/* Custom styles for animations and smooth interactive elements */
+@layer base {
+  body {
+    @apply font-sans antialiased text-[16px] text-slate-800 dark:text-slate-200 bg-slate-50 dark:bg-slate-900 transition-colors duration-300 leading-relaxed;
+  }
+  
+  h1 {
+    @apply text-3xl md:text-4xl font-extrabold tracking-tight leading-tight;
+  }
+  
+  h2 {
+    @apply text-2xl md:text-3xl font-extrabold tracking-tight leading-snug;
+  }
+  
+  h3 {
+    @apply text-xl md:text-2xl font-bold tracking-tight;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-700 rounded-full hover:bg-slate-400 dark:hover:bg-slate-600;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  @apply bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-white/20 dark:border-slate-800/50;
+}
+.glass-card {
+  @apply bg-white/70 dark:bg-slate-800/50 backdrop-blur-md border border-white/10 dark:border-slate-700/30;
+}
+
+/* Custom layout container (desktop centered 1280px / 1440px) */
+.custom-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* Breakpoint utility definitions */
+@media (min-width: 576px) {
+  .custom-container {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+@media (min-width: 992px) {
+  .custom-container {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
